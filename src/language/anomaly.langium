@@ -100,10 +100,10 @@ Unary infers Expression:
         operator=('-' | '+')
         operand=Unary
     )
-    | Exponentation;
+    | Exponentiation;
 
 // Exponents
-Exponentation infers Expression:
+Exponentiation infers Expression:
     Primary
     (
         {infer BinaryExpression.left=current}
